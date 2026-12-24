@@ -12,13 +12,13 @@ I am an AI engineer exploring how agents remember context, understand documents,
 
 ### [Agent Team Manager](https://github.com/jialeiliu-research/agent-team-manager)
 
-Coordinate multiple AI workers by talking to one Manager agent. Reusable skills and scripts record tasks, handoffs, and acceptance evidence; CLI and HTML views help you inspect the work. Agent communication uses tools provided by the host.
+Talk to one Manager agent to coordinate multiple AI workers. Skills and scripts record assignments, handoffs, and acceptance evidence; CLI and HTML views make those records easier to inspect. Worker communication depends on the agent tools available in your host.
 
 [![Agent Team Manager: you, Manager, workers, and evidence, with results returned for review.](assets/agent-team-manager.svg)](https://github.com/jialeiliu-research/agent-team-manager)
 
 ### [Inbox Butler](https://github.com/jialeiliu-research/inbox-butler)
 
-An AI-assisted Gmail organizer built with Python and MCP. It turns mail into source-validated briefings and keeps proposed actions available for review.
+An AI-assisted Gmail organizer built with Python and MCP. It creates source-validated briefings and supports reviewed actions. The public repository includes synthetic examples you can run without connecting your mailbox.
 
 [![Inbox Butler: mail sources, AI briefing, your review, and approved action.](assets/inbox-butler.svg)](https://github.com/jialeiliu-research/inbox-butler)
 
