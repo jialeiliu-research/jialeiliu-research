@@ -1,27 +1,29 @@
-# Jialei Liu
+![Jialei Liu. Explore the Boundaries.](assets/banner.svg)
 
-*Explore the Boundaries.*
+I am an AI engineer exploring how agents remember context, understand documents, and work reliably with people.
 
-I am an AI engineer interested in how agents remember context, understand documents, and collaborate reliably with people.
+## Research interests
 
-My research interests include:
-
-- **Agent memory:** representing changing information over time and retrieving context that is useful for the current task.
-- **Multimodal document understanding:** combining vision-language models and agent workflows to interpret documents.
-- **Reliable agent collaboration:** making assignments, handoffs, reviews, and acceptance checks explicit and inspectable.
+- **Agent memory** — How can an agent retrieve useful history while accounting for information that changes over time?
+- **Multimodal document understanding** — How can vision-language models and agent workflows interpret documents accurately?
+- **Reliable agent collaboration** — How can teams of agents make their work inspectable through clear assignments, handoffs, and evaluations?
 
 ## Selected projects
 
 ### [Agent Team Manager](https://github.com/jialeiliu-research/agent-team-manager)
 
-A workflow toolkit for coordinating multiple AI workers through one Manager agent. It includes reusable skills, task and handoff records, and CLI/HTML views of recorded work. It uses the host's agent tools; it does not provide an independent agent runtime.
+Coordinate multiple AI workers by talking to one Manager agent. Reusable skills and scripts record tasks, handoffs, and acceptance evidence; CLI and HTML views help you inspect the work. Agent communication uses tools provided by the host.
+
+[![Agent Team Manager: you, Manager, workers, and evidence, with results returned for review.](assets/agent-team-manager.svg)](https://github.com/jialeiliu-research/agent-team-manager)
 
 ### [Inbox Butler](https://github.com/jialeiliu-research/inbox-butler)
 
-An AI-assisted Gmail organizer built with Python and MCP. It emphasizes source-validated briefings and reviewed actions.
+An AI-assisted Gmail organizer built with Python and MCP. It turns mail into source-validated briefings and keeps proposed actions available for review.
 
-## Current investigations
+[![Inbox Butler: mail sources, AI briefing, your review, and approved action.](assets/inbox-butler.svg)](https://github.com/jialeiliu-research/inbox-butler)
 
-I am exploring temporal context retrieval for personal agents and VLM-assisted document interpretation. These are ongoing investigations; I will share reproducible experiments as they become ready.
+## What I am exploring now
 
-I value evaluations that distinguish observed activity from verified results, preserve evidence, and make limitations clear.
+Temporal context retrieval for personal agents and VLM-assisted document interpretation. These are ongoing investigations; I will share reproducible experiments as they become ready.
+
+I value clear baselines, traceable evidence, and evaluations that distinguish observed activity from verified results.
