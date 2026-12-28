@@ -14,9 +14,13 @@ I am an AI engineer exploring how agents remember context, understand documents,
 
 ### [SelfOS](https://github.com/jialeiliu-research/SelfOS)
 
-A local workspace for turning selected AI conversations and documents into source-linked knowledge. Browse records and originals, explicitly start model-backed processing, and inspect saved checkpoints. [See interface examples and setup](https://github.com/jialeiliu-research/SelfOS#see-what-you-can-do).
+**Turn AI conversations into knowledge you can use again.**
 
-[![SelfOS: select sources, preview a sample, start processing, and review records with originals.](assets/selfos.svg)](https://github.com/jialeiliu-research/SelfOS)
+SelfOS organizes selected AI conversations and documents into a local, Markdown-based knowledge workspace. Find project decisions, preferences and reusable experience, then open the original sources to check the context. File-reading agents can use the retained knowledge across sessions.
+
+[![SelfOS knowledge search with an invented balcony garden project.](https://raw.githubusercontent.com/jialeiliu-research/SelfOS/4fac0f7fe549cef41b68e53c9600119e04c814f0/docs/images/knowledge-search.png)](https://github.com/jialeiliu-research/SelfOS)
+
+*Actual interface with fictional example data. Model processing starts explicitly and may send selected content to your configured provider.* [See interface examples and setup](https://github.com/jialeiliu-research/SelfOS#see-what-you-can-do).
 
 ### [Agent Team Manager](https://github.com/jialeiliu-research/agent-team-manager)
 
