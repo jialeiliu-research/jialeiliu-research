@@ -2,6 +2,8 @@
 
 I am an AI engineer exploring how agents remember context, understand documents, and work reliably with people.
 
+[Personal website](https://jialeiliu-research.github.io/)
+
 ## Research interests
 
 - **Agent memory** — How can an agent retrieve useful history while accounting for information that changes over time?
@@ -9,6 +11,12 @@ I am an AI engineer exploring how agents remember context, understand documents,
 - **Reliable agent collaboration** — How can teams of agents make their work inspectable through clear assignments, handoffs, and evaluations?
 
 ## Selected projects
+
+### [SelfOS](https://github.com/jialeiliu-research/SelfOS)
+
+A local workspace for turning selected AI conversations and documents into source-linked knowledge. Browse records and originals, explicitly start model-backed processing, and inspect saved checkpoints. [See interface examples and setup](https://github.com/jialeiliu-research/SelfOS#see-what-you-can-do).
+
+[![SelfOS: select sources, preview a sample, start processing, and review records with originals.](assets/selfos.svg)](https://github.com/jialeiliu-research/SelfOS)
 
 ### [Agent Team Manager](https://github.com/jialeiliu-research/agent-team-manager)
 
